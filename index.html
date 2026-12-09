@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Home lab status</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--fg:#14181f;--mut:#667085;--line:#e4e7ec;--ok:#12a150;--bad:#d92d20;--warn:#f79009;--none:#c9ced6}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--fg:#e8ebf0;--mut:#98a2b3;--line:#262c36;--ok:#2ecc71;--bad:#ff5a4d;--warn:#ffb020;--none:#3a4150}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:24px;margin:0 0 16px}
+h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:28px 0 8px}
+.banner{padding:14px 18px;border-radius:12px;font-weight:600;color:#fff}
+.banner.ok{background:var(--ok)}.banner.warn{background:var(--warn);color:#1a1200}.banner.bad{background:var(--bad)}
+ul{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+li{padding:14px 16px;border-top:1px solid var(--line)}li:first-child{border-top:0}
+.top{display:flex;align-items:center;gap:10px}
+.nm{font-weight:600;flex:1}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--none);flex:none}
+.dot.up{background:var(--ok)}.dot.down{background:var(--bad)}.dot.degraded,.dot.maintenance{background:var(--warn)}
+.st{font-size:13px;color:var(--mut)}.st.up{color:var(--ok)}.st.down{color:var(--bad)}.st.degraded,.st.maintenance{color:var(--warn)}
+.tag{font-size:11px;font-weight:600;background:var(--line);color:var(--mut);border-radius:6px;padding:1px 6px;margin-left:6px}
+.bar{display:flex;gap:2px;margin:10px 0 6px;height:22px}
+.bar i{flex:1;border-radius:2px;background:var(--none);min-width:2px}
+.bar i.cu{background:var(--ok)}.bar i.cd{background:var(--bad)}.bar i.cw{background:var(--warn)}
+.meta{display:flex;gap:16px;font-size:12px;color:var(--mut)}.meta span:first-child{flex:1}.meta b{color:var(--fg);font-weight:600}
+footer{margin-top:28px;font-size:12px;color:var(--mut);text-align:center}
+</style>
+</head>
+<body>
+<main>
+<h1>Home lab status</h1>
+<div class="banner ok">All systems operational</div>
+<section><h2>Infrastructure</h2><ul>
+<li><div class="top"><span class="dot up"></span><span class="nm">File storage</span><span class="st up">Operational</span></div><div class="bar" role="img" aria-label="last 24 hours history"><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i></div><div class="meta"><span>last 24 hours</span><span>24h <b>100%</b></span><span>30d <b>100%</b></span></div></li>
+</ul></section>
+<section><h2>Home &amp; family</h2><ul>
+<li><div class="top"><span class="dot up"></span><span class="nm">Phone system</span><span class="st up">Operational</span></div><div class="bar" role="img" aria-label="last 24 hours history"><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cw" title="partial outage"></i><i class="cw" title="partial outage"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i></div><div class="meta"><span>last 24 hours</span><span>24h <b>99.22%</b></span><span>30d <b>99.94%</b></span></div></li>
+<li><div class="top"><span class="dot up"></span><span class="nm">Reading app</span><span class="st up">Operational</span></div><div class="bar" role="img" aria-label="last 24 hours history"><i class="cd" title="down"></i><i class="cu" title="operational"></i><i class="cw" title="partial outage"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cw" title="partial outage"></i><i class="cw" title="partial outage"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i><i class="cu" title="operational"></i></div><div class="meta"><span>last 24 hours</span><span>24h <b>96.0%</b></span><span>30d <b>80.6%</b></span></div></li>
+</ul></section>
+<footer>Last updated: Wed, Dec 9, 2026, 10:38 AM MST (America/Denver)<br>Refreshed hourly</footer>
+</main>
+</body>
+</html>
